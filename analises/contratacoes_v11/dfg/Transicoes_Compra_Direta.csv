@@ -1,0 +1,195 @@
+﻿Origem,Destino,Frequencia,Mediana_dias,Exibida_no_PDF
+E-mail,E-mail,119,0.0,True
+Informação,Informação,83,0.2708333333333333,True
+E-mail,Proposta,58,0.0,True
+Certidão,Certidão,48,0.0,True
+Pesquisa de Preços,Pesquisa de Preços,32,0.0,True
+Publicação,Publicação,31,0.0,True
+Proposta,E-mail,28,1.0,True
+Pré-Empenho,Informação,26,0.5947916666666666,True
+Certidão,Informação,25,0.49027777777777776,True
+Informação,Pré-Empenho,22,0.4041666666666667,True
+Publicação,E-mail,22,0.0,True
+Parecer,Decisão,21,0.0020833333333333333,True
+Termo de Referência - TR,E-mail,21,2.0,True
+Decisão,Nota de Empenho,16,2.403125,True
+Decisão,Parecer,15,0.8715277777777778,True
+Nota de Empenho,E-mail,15,0.0,True
+E-mail,Ofício,14,0.6260416666666666,True
+Estudos Técnicos Preliminares - ETP,Termo de Referência - TR,14,0.5,True
+Informação,Decisão,13,5.088888888888889,False
+Atesto,Informação,12,1.68125,False
+Termo de Referência - TR,Gerenciamento de Riscos de Contratações,12,0.7298611111111111,False
+Informação,Comprovante,11,0.0,False
+Nota de Empenho,Nota de Empenho,11,0.0,False
+Documento de Oficialização da Demanda - DOD,Termo de Referência - TR,10,6.91875,False
+E-mail,Certidão,10,5.5,False
+E-mail,Publicação,10,0.5,False
+Proposta,Certidão,10,0.0,False
+Documento de Oficialização da Demanda - DOD,Estudos Técnicos Preliminares - ETP,9,7.243055555555555,False
+Gerenciamento de Riscos de Contratações,Termo de Referência - TR,9,6.285416666666666,False
+Pesquisa de Preços,Certidão,9,0.0,False
+Termo de Referência - TR,Estudos Técnicos Preliminares - ETP,9,0.74375,False
+E-mail,Informação,7,0.5034722222222222,False
+Estudos Técnicos Preliminares - ETP,Gerenciamento de Riscos de Contratações,7,0.01875,False
+Informação,E-mail,7,4.4527777777777775,False
+Nota Fiscal,Atesto,7,0.7083333333333334,False
+Ofício,E-mail,7,0.37083333333333335,False
+Pesquisa de Preços,E-mail,7,1.0,False
+Certidão,Atesto,6,0.6434027777777778,False
+Declaração,Pesquisa de Preços,6,0.0,False
+E-mail,Pesquisa de Preços,6,1.0,False
+Informação,Certidão,6,0.9763888888888889,False
+Nota Fiscal,Certidão,6,0.0,False
+Ofício,Publicação,6,0.38055555555555554,False
+Proposta,Declaração,6,0.0,False
+Proposta,Publicação,6,0.0,False
+Publicação,Nota Fiscal,6,22.5,False
+Contrato,Contrato,5,0.0,False
+Informação,Parecer,5,4.941666666666666,False
+Parecer,Nota de Empenho,5,2.38125,False
+Portaria,Certidão,5,0.5611111111111111,False
+Termo de Referência - TR,Termo de Referência - TR,5,7.0,False
+Certidão,Nota Fiscal,4,0.0,False
+Certidão,Parecer,4,1.1815972222222222,False
+Certidão,Publicação,4,2.567708333333333,False
+Comprovante,E-mail,4,16.0,False
+Comprovante,Informação,4,1.9638888888888888,False
+E-mail,Termo de Referência - TR,4,1.0,False
+Gerenciamento de Riscos de Contratações,E-mail,4,10.802430555555556,False
+Informação,Publicação,4,0.0,False
+Atesto,Certidão,3,4.29375,False
+Autorização,Autorização,3,0.0,False
+Certificado,Decisão,3,0.6729166666666667,False
+Contrato,Publicação,3,5.276388888888889,False
+Declaração,Declaração,3,0.0,False
+Documento de Oficialização da Demanda - DOD,Memorando,3,0.08472222222222223,False
+E-mail,Contrato,3,1.7236111111111112,False
+E-mail,Nota Fiscal,3,36.0,False
+Informação,Certificado,3,5.576388888888889,False
+Nota de Empenho,Certidão,3,1.4520833333333334,False
+Nota de Empenho,Publicação,3,3.0,False
+Ofício,Nota Fiscal,3,3.59375,False
+Proposta,Informação,3,0.6722222222222223,False
+Atesto,Atesto,2,0.15520833333333334,False
+Certidão,Pré-Empenho,2,0.0,False
+Certidão,Recibo,2,0.0,False
+Certificado,Parecer,2,0.711111111111111,False
+Decisão,Certificado,2,3.818402777777778,False
+Decisão,Decisão,2,2.187152777777778,False
+Decisão,E-mail,2,1.9510416666666666,False
+Decisão,Informação,2,5.394791666666666,False
+Declaração,E-mail,2,14.0,False
+E-mail,Atesto,2,0.6923611111111112,False
+E-mail,Carta,2,0.0,False
+Informação,Atesto,2,0.296875,False
+Informação,Minuta,2,7.093055555555555,False
+Memorando,Estudos Técnicos Preliminares - ETP,2,9.367361111111112,False
+Minuta,E-mail,2,9.365277777777777,False
+Nota,Informação,2,0.5302083333333333,False
+Nota Fiscal,E-mail,2,0.0,False
+Nota Fiscal,Nota Fiscal,2,0.0,False
+Nota de Empenho,Portaria,2,1.0965277777777778,False
+Portaria,Portaria,2,0.49930555555555556,False
+Proposta,Atestado,2,0.0,False
+Proposta,Pesquisa de Preços,2,0.0,False
+Publicação,Nota de Empenho,2,0.5,False
+Publicação,Ofício,2,0.58125,False
+Publicação,Portaria,2,5.229513888888889,False
+Atestado,Atestado,1,0.0,False
+Atestado,Declaração,1,0.0,False
+Atestado,Pesquisa de Preços,1,0.0,False
+Atestado,Publicação,1,2.0,False
+Atesto,E-mail,1,1.2916666666666667,False
+Atesto,Publicação,1,0.24444444444444444,False
+Autorização,Resolução,1,0.0,False
+Carta,Certidão,1,0.0,False
+Carta,Certificado,1,0.0,False
+Carta,Informação,1,5.0,False
+Certidão,Atestado,1,0.0,False
+Certidão,Comprovante,1,29.43888888888889,False
+Certidão,Declaração,1,0.0,False
+Certidão,E-mail,1,1.0,False
+Certidão,Estudos Técnicos Preliminares - ETP,1,0.07777777777777778,False
+Certidão,Nota de Empenho,1,0.0,False
+Certidão,Pesquisa de Preços,1,0.0,False
+Certidão,Proposta,1,0.0,False
+Certidão,Resolução,1,0.0,False
+Certidão,Termo de Referência - TR,1,121.44722222222222,False
+Certificado,Pesquisa de Preços,1,0.0,False
+Comprovante,Certidão,1,0.6875,False
+Comprovante,Comprovante,1,0.0,False
+Contrato,Termo,1,0.0,False
+Decisão,Certidão,1,5.51875,False
+Decisão,Termo de Referência - TR,1,1.426388888888889,False
+Declaração,Certidão,1,0.0,False
+Declaração,Informação,1,0.43680555555555556,False
+Declaração,Nota Fiscal,1,0.0,False
+Declaração,Termo de Referência - TR,1,21.0,False
+Documento de Oficialização da Demanda - DOD,Informação,1,65.18402777777777,False
+Documento de Oficialização da Demanda - DOD,Minuta,1,1.0520833333333333,False
+E-mail,Declaração,1,0.0,False
+E-mail,Licença,1,0.0,False
+E-mail,Mandado de Notificação,1,0.4791666666666667,False
+E-mail,Minuta,1,5.5472222222222225,False
+Edital,Decisão,1,0.7347222222222223,False
+Edital,Informação,1,0.0,False
+Estudos Técnicos Preliminares - ETP,E-mail,1,10.311805555555555,False
+Estudos Técnicos Preliminares - ETP,Pesquisa de Preços,1,4.28125,False
+Estudos Técnicos Preliminares - ETP,Portaria,1,0.5423611111111111,False
+Gerenciamento de Riscos de Contratações,Certidão,1,7.4534722222222225,False
+Gerenciamento de Riscos de Contratações,Estudos Técnicos Preliminares - ETP,1,1.804861111111111,False
+Gerenciamento de Riscos de Contratações,Memorando,1,105.16111111111111,False
+Gerenciamento de Riscos de Contratações,Minuta,1,7.928472222222222,False
+Gerenciamento de Riscos de Contratações,Portaria,1,2.4472222222222224,False
+Gerenciamento de Riscos de Contratações,Pré-Empenho,1,0.4423611111111111,False
+Informação,Declaração,1,1.4034722222222222,False
+Informação,Edital,1,0.0,False
+Informação,Estudos Técnicos Preliminares - ETP,1,0.0,False
+Informação,Nota,1,26.552777777777777,False
+Informação,Nota de Empenho,1,0.6118055555555556,False
+Informação,Portaria,1,2.3944444444444444,False
+Informação,Termo,1,7.154166666666667,False
+Informação,Termo de Referência - TR,1,6.274305555555555,False
+Licença,Informação,1,12.49375,False
+Licença,Licença,1,0.0,False
+Mandado de Notificação,Resposta,1,0.5208333333333334,False
+Memorando,Minuta,1,2.8006944444444444,False
+Memorando,Termo de Referência - TR,1,19.271527777777777,False
+Minuta,Decisão,1,2.06875,False
+Minuta,Estudos Técnicos Preliminares - ETP,1,2.5347222222222223,False
+Minuta,Minuta,1,0.6180555555555556,False
+Minuta,Parecer,1,0.9722222222222222,False
+Minuta,Portaria,1,0.13194444444444445,False
+Minuta,Termo de Referência - TR,1,0.4527777777777778,False
+Nota Fiscal,Declaração,1,0.0,False
+Nota Fiscal,Ofício,1,0.56875,False
+Nota de Empenho,Nota,1,0.0,False
+Nota de Empenho,Parecer,1,0.3784722222222222,False
+Ofício,Atesto,1,0.18680555555555556,False
+Parecer,E-mail,1,6.334722222222222,False
+Parecer,Publicação,1,7.420138888888889,False
+Pesquisa de Preços,Carta,1,6.0,False
+Pesquisa de Preços,Declaração,1,4.0,False
+Portaria,Informação,1,0.12708333333333333,False
+Portaria,Publicação,1,0.28402777777777777,False
+Portaria,Termo de Referência - TR,1,0.24027777777777778,False
+Proposta,Documento de Oficialização da Demanda - DOD,1,0.6715277777777777,False
+Proposta,Proposta,1,0.0,False
+Proposta,Pré-Empenho,1,2.0,False
+Proposta,Termo de Referência - TR,1,1.0,False
+Pré-Empenho,Pré-Empenho,1,0.0,False
+Publicação,Informação,1,0.7479166666666667,False
+Publicação,Nota,1,19.0,False
+Publicação,Relatório,1,75.0,False
+Recibo,Certidão,1,0.0,False
+Recibo,Informação,1,0.7875,False
+Relatório,Requisição,1,0.0,False
+Requisição,Certidão,1,1.0,False
+Resolução,Contrato,1,0.0,False
+Resolução,Informação,1,1.4006944444444445,False
+Termo,Documento de Oficialização da Demanda - DOD,1,0.5583333333333333,False
+Termo,Edital,1,3.448611111111111,False
+Termo de Referência - TR,Informação,1,0.7256944444444444,False
+Termo de Referência - TR,Minuta,1,9.0,False
+Termo de Referência - TR,Proposta,1,18.0,False

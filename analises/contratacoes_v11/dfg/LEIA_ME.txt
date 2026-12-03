@@ -1,0 +1,6 @@
+DFGs documentais — Pregão e Compra Direta
+Caso: PROTOCOLO_PROC_EM_TRAMITACAO. Atividade: SERIE_NOME.
+Ordenação: TIMESTAMP_ISO e ID_DOCUMENTO numérico em caso de empate.
+Uma ocorrência por processo e ID_DOCUMENTO. São usados todos os tipos de documento e os casos classificados por rito presentes nos dois CSVs, sem corte pelo marco de encerramento da análise de conformidade.
+A frequência é o número de ocorrências consecutivas dentro de cada processo. A duração exibida é a mediana do intervalo entre registros consecutivos da transição, em dias corridos. Um intervalo de zero indica coincidência de horário; o desempate por ID é convencional.
+Os PDFs mostram as 18 transições mais frequentes de cada rito e incluem os empates na última posição. Os arquivos Transicoes contêm todas as transições observadas. Os números nos nós são totais do log, antes do filtro gráfico.

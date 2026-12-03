@@ -1,0 +1,37 @@
+digraph DFG {
+graph [rankdir=LR,bgcolor="white",pad=.22,nodesep=.24,ranksep=.55,splines=polyline,labelloc=t,fontname="DejaVu Sans",fontsize=14];
+node [shape=box,style="rounded,filled",fillcolor="#eef5fc",color="#6384a8",fontname="DejaVu Sans",fontsize=10,margin=".12,.07"];
+edge [color="#496c8e",fontcolor="#234c71",fontname="DejaVu Sans",fontsize=9,arrowsize=.65];
+label="Compra Direta — sucessão direta de documentos\n24 processos  •  1108 documentos únicos  •  18 de 194 transições distintas exibidas\nSetas: frequência  |  mediana em dias";
+n0 [label="Certidão\n107 registros"];
+n1 [label="Decisão\n41 registros"];
+n2 [label="E-mail\n247 registros"];
+n3 [label="Estudos Técnicos\nPreliminares - ETP\n24 registros"];
+n4 [label="Informação\n174 registros"];
+n5 [label="Nota de Empenho\n36 registros"];
+n6 [label="Ofício\n17 registros"];
+n7 [label="Parecer\n28 registros"];
+n8 [label="Pesquisa de Preços\n50 registros"];
+n9 [label="Proposta\n61 registros"];
+n10 [label="Pré-Empenho\n27 registros"];
+n11 [label="Publicação\n71 registros"];
+n12 [label="Termo de Referência - TR\n50 registros"];
+n2 -> n2 [label="119  |  0,0 d",penwidth=3.03];
+n4 -> n4 [label="83  |  0,3 d",penwidth=2.36];
+n2 -> n9 [label="58  |  0,0 d",penwidth=1.89];
+n0 -> n0 [label="48  |  0,0 d",penwidth=1.70];
+n8 -> n8 [label="32  |  0,0 d",penwidth=1.40];
+n11 -> n11 [label="31  |  0,0 d",penwidth=1.38];
+n9 -> n2 [label="28  |  1,0 d",penwidth=1.33];
+n10 -> n4 [label="26  |  0,6 d",penwidth=1.29];
+n0 -> n4 [label="25  |  0,5 d",penwidth=1.27];
+n4 -> n10 [label="22  |  0,4 d",penwidth=1.21];
+n11 -> n2 [label="22  |  0,0 d",penwidth=1.21];
+n7 -> n1 [label="21  |  0,0 d",penwidth=1.19];
+n12 -> n2 [label="21  |  2,0 d",penwidth=1.19];
+n1 -> n5 [label="16  |  2,4 d",penwidth=1.10];
+n1 -> n7 [label="15  |  0,9 d",penwidth=1.08];
+n5 -> n2 [label="15  |  0,0 d",penwidth=1.08];
+n2 -> n6 [label="14  |  0,6 d",penwidth=1.06];
+n3 -> n12 [label="14  |  0,5 d",penwidth=1.06];
+}
